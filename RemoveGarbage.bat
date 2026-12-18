@@ -15,6 +15,7 @@ powershell -command "Remove-Item '%ProgramData%\NVIDIA\NGX\models\*' -Recurse -F
 attrib +h +s "%LocalAppData%\ConnectedDevicesPlatform"
 attrib -h -s "%LocalAppData%\IconCache.db"
 del "%WinDir%\MEMORY.DMP"
+del "%WinDir%\LiveKernelReports\*.dmp"
 del "%LocalAppData%\Discord\*.log"
 del "%LocalAppData%\GitHubDesktop\*.log"
 del "%LocalAppData%\Postman\*.log"
